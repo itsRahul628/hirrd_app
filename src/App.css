@@ -1,0 +1,39 @@
+.grid-background{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    linear-gradient(to right, rgba(37, 24, 122, 0.973), transparent 1px),
+    linear-gradient(to bottom, rgba(35, 39, 116, 0.686), transparent 1px);
+
+    background-size: 50px 50px;
+    pointer-events: none;
+    z-index: -1;
+
+}
+
+/* 
+.grid-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(32, 26, 92, 0.612), transparent);
+} */
+
+
+.grid-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle,
+    rgba(138, 92, 246, 0.25) 0%,   /* light lavender purple center */
+    rgba(32, 26, 92, 0.45) 60%,    /* medium purple */
+    rgba(15, 10, 40, 0.85) 100%    /* dark outside */
+  );
+}
